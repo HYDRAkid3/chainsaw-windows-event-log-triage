@@ -19,7 +19,7 @@ Chainsaw's built-in rules returned no detections. However, Sigma-based hunting i
 
 The `whoami` command is not inherently malicious. Its investigative significance came from the surrounding process ancestry: it was launched by `cmd.exe`, which had been created by a temporary executable launched through `msiexec.exe`.
 
-> **Analyst verdict: Suspicious — escalation recommended**
+> **Analyst verdict: Suspicious - escalation recommended**
 
 ---
 
