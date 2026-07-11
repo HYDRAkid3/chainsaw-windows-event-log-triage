@@ -322,9 +322,9 @@ The Sigma rule contained the following ATT&CK tags:
 | Discovery | System Owner/User Discovery | `T1033` |
 | Discovery | Account Discovery: Local Account | `T1087.001` |
 
-For the observed `whoami` event, **T1033 — System Owner/User Discovery** was the most directly applicable mapping because the command identifies the user associated with the current session.
+For the observed `whoami` event, **T1033 - System Owner/User Discovery** was the most directly applicable mapping because the command identifies the user associated with the current session.
 
-The broader Sigma rule also includes **T1087.001 — Account Discovery: Local Account** because it detects additional commands that enumerate local accounts.
+The broader Sigma rule also includes **T1087.001 - Account Discovery: Local Account** because it detects additional commands that enumerate local accounts.
 
 ---
 
@@ -355,7 +355,7 @@ This demonstrates why alerts should be evaluated using execution context rather 
 
 ## Analyst Assessment
 
-> **Verdict: Suspicious — escalation recommended**
+> **Verdict: Suspicious - escalation recommended**
 
 The available evidence showed an unusual sequence in which:
 
